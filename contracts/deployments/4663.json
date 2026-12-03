@@ -1,0 +1,14 @@
+{
+  "chainId": 4663,
+  "contract": "0x34985339a088270b70bf60da9d1c6ef25e17aa79",
+  "tx": "0xecabf1ebf387fdcb0449a4efe32f776ea373de4a25fccd10c000d98fbffb82c3",
+  "block": 128300856,
+  "sealer": "0x8A7F842895ae78D550Cb7e73e6A06275FE7a2644",
+  "codeHash": "0x4ad97f7f02c3ac311314c9b9531ea4f9c940018ba9148dda51149f83a2f7dcd9",
+  "deployedAt": "2026-12-02T16:36:39.601Z",
+  "sourcify": {
+    "match": "exact_match",
+    "job": "219a9da5-5950-4b4c-a66f-8adfc2e9ad25",
+    "verifiedAt": "2026-12-02"
+  }
+}

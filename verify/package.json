@@ -1,0 +1,47 @@
+{
+  "name": "skuldr",
+  "version": "0.1.0",
+  "description": "Verify Skuldr's sealed agent receipts yourself: recompute hashes and the daily Merkle root, and check them against the SkuldrReceipts contract on Robinhood Chain.",
+  "type": "module",
+  "bin": {
+    "skuldr": "bin/skuldr.mjs"
+  },
+  "exports": {
+    ".": "./src/verify.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@noble/hashes": "^1.8.0"
+  },
+  "keywords": [
+    "skuldr",
+    "paper-trading",
+    "options",
+    "merkle",
+    "receipts",
+    "robinhood-chain",
+    "verify"
+  ],
+  "homepage": "https://skuldr.online",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/skuldrapp/skuldr.git",
+    "directory": "verify"
+  },
+  "bugs": {
+    "url": "https://github.com/skuldrapp/skuldr/issues"
+  },
+  "license": "MIT",
+  "author": "Skuldr",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
