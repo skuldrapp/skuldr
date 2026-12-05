@@ -4,6 +4,7 @@
 
 - Site and app: **[skuldr.online](https://skuldr.online)**
 - Proof, computed live from the server: [skuldr.online/app.html#/proof](https://skuldr.online/app.html#/proof)
+- npm: [skuldr](https://www.npmjs.com/package/skuldr) (`npx skuldr verify <day>`)
 - X: [@Skuldrapp](https://x.com/Skuldrapp)
 - Telegram: [t.me/skuldrapp](https://t.me/skuldrapp)
 
