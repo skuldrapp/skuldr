@@ -4,6 +4,7 @@
 
 - Site and app: **[skuldr.online](https://skuldr.online)**
 - Proof, computed live from the server: [skuldr.online/app.html#/proof](https://skuldr.online/app.html#/proof)
+- X: [@Skuldrapp](https://x.com/Skuldrapp)
 - Telegram: [t.me/skuldrapp](https://t.me/skuldrapp)
 
 Paper trading only: no real-money orders, no deposits, and no funds held. Option prices are modeled, because Robinhood Chain has no ETH option market. Not financial advice.
@@ -30,7 +31,7 @@ The server (sign-in, holder credit ledger, AI calls) and the web app are not in 
 
 ## Tokens
 
-Skuldr has two tokens, one on Robinhood Chain and one on Elysium. Their contract addresses are posted only on skuldr.online and t.me/skuldrapp. Treat any other address as fake.
+Skuldr has two tokens, one on Robinhood Chain and one on Elysium. Their contract addresses are posted only on skuldr.online, x.com/Skuldrapp and t.me/skuldrapp. Treat any other address as fake.
 
 ## License
 
