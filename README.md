@@ -32,7 +32,7 @@ The server (sign-in, holder credit ledger, AI calls) and the web app are not in 
 
 ## Tokens
 
-Skuldr has two tokens, one on Robinhood Chain and one on Elysium. Their contract addresses are posted only on skuldr.online, x.com/Skuldrapp and t.me/skuldrapp. Treat any other address as fake.
+Skuldr has one token on two chains. It launches on Pons on Robinhood Chain, and the same token comes to Elysium through Montra; a balance on both chains counts as one. Its contract addresses (one per chain) are posted only on skuldr.online, x.com/Skuldrapp and t.me/skuldrapp. Treat any other address as fake.
 
 ## License
 
